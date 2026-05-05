@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JobSystem.Api/JobSystem.Api.csproj" />
+    <Project Path="src/JobSystem.Application/JobSystem.Application.csproj" />
+    <Project Path="src/JobSystem.Domain/JobSystem.Domain.csproj" />
+    <Project Path="src/JobSystem.Infrastructure/JobSystem.Infrastructure.csproj" />
+    <Project Path="src/JobSystem.Worker/JobSystem.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/JobSystem.Application.Tests/JobSystem.Application.Tests.csproj" />
+  </Folder>
+</Solution>

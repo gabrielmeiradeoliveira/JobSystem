@@ -1,0 +1,28 @@
+# Build results
+bin/
+obj/
+
+# Local .NET CLI state
+.dotnet-home/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
